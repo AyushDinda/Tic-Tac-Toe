@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .container{
     text-align: center;
 }
@@ -64,4 +65,72 @@
     width: 50px;
     height: 50px;
     padding: 20px 20px;
+=======
+.container{
+    text-align: center;
+}
+.title{
+    color: white;
+    font-size: 2.5rem;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title span{
+    color: #61dafb;
+    margin-left: 10px;
+}
+.reset{
+    /* width: 250px;
+    height: 100px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    background: #61dafb;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    cursor: pointer;
+    color: rgba(1, 25, 27, 0.676); */
+    width: 150px;
+    height: 50px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    background: #1f3540;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    cursor: pointer;
+    color: rgba(180, 203, 205, 0.676);  
+    font-weight: bold;
+}
+.boxes{
+    display: flex;
+    height: 180px;
+    width: 180px;
+    background: #1f3540;
+    /* border: 4px solid #61dafb; */
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 3.5px;
+}
+.board{
+    height: 600px;
+    width: 564px;
+    display: flex;
+    margin: auto;
+    
+}
+.boxes img{
+    margin: 50px 50px;
+}
+.title img{
+    width: 50px;
+    height: 50px;
+    padding: 20px 20px;
+>>>>>>> f533de38e27fecd98f0d464a43e85bf986e7c32d
 }
